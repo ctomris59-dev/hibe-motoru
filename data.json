@@ -2075,96 +2075,6 @@
     "linkKontrol": "2026-11-30T17:56:27.165Z"
   },
   {
-    "baslik": "KOSGEB Girişimci Destek Programı 2026: 264 bin TL hibe, 2,25 milyon TL destek!",
-    "tur": "Hibe",
-    "kaynak": "İstanbul Ticaret Gazetesi",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "Tüm Sektörler"
-    ],
-    "tutar": "264 bin TL hibe, 2,25 milyon TL destek",
-    "durum": "açık",
-    "son": "2026-10-13",
-    "aciklama": "KOSGEB'in yenilenen Girişimci Destek Programı kapsamında girişimcilere iş kurma ve iş geliştirme konularında destek sağlanmaktadır.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7795/girisimci-destek-programi",
-    "id": 207
-  },
-  {
-    "baslik": "KOSGEB'den Girişimcilere 2 Milyon 250 Bin Liralık Destek",
-    "tur": "Hibe",
-    "kaynak": "Facebook",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "Tüm Sektörler"
-    ],
-    "tutar": "2.250.000 TL",
-    "durum": "açık",
-    "son": "2026-10-21",
-    "aciklama": "KOSGEB, yeni işletmelerin kurulmasını ve büyümesini desteklemek amacıyla Girişimci Destek Programı’nı yeniden yapılandırdı. Program kapsamında girişimcilere iş kurma ve iş geliştirme konularında destek sağlanmaktadır.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7795/girisimci-destek-programi",
-    "id": 208
-  },
-  {
-    "baslik": "KOSGEB'den Girişimcilere 2 Milyon 250 Bin Liralık Destek",
-    "tur": "Hibe",
-    "kaynak": "Denizli Yeni Olay Haber",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "Tüm Sektörler"
-    ],
-    "tutar": "2.250.000 TL",
-    "durum": "açık",
-    "son": "2026-10-15",
-    "aciklama": "KOSGEB, yeni işletmelerin kurulmasını ve büyümesini desteklemek amacıyla Girişimci Destek Programı’nı yeniden yapılandırdı. Program kapsamında girişimcilere iş kurma ve iş geliştirme konularında destek sağlanmaktadır.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7795/girisimci-destek-programi",
-    "id": 209
-  },
-  {
-    "baslik": "KOBİ'lerin Küresel Rekabet Gücünü Artıracak Destek Programına Başvurular Başladı!",
-    "tur": "Hibe",
-    "kaynak": "Kosgeb",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "KOBİ"
-    ],
-    "tutar": null,
-    "durum": "açık",
-    "son": "2026-09-07",
-    "aciklama": "KOBİ'lerin küresel rekabet gücünü artırmaya yönelik yeni destek programı için başvurular açılmıştır.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7796/kobilerin-kuresel-rekabet-gucunu-artiracak-destek-programi",
-    "id": 210
-  },
-  {
-    "baslik": "Kırsal kalkınma desteklerinde başvuru süresi uzatıldı",
-    "tur": "Hibe",
-    "kaynak": "TRT Haber",
-    "grup": "Tarım Destekleri",
-    "sektor": [
-      "Tarım"
-    ],
-    "tutar": null,
-    "durum": "açık",
-    "son": "2026-06-06",
-    "aciklama": "Kırsal kalkınma destekleri için başvuru süresi uzatılmıştır.",
-    "url": "https://www.tarimorman.gov.tr/Sayfalar/Destekler/Kırsal-Kalkınma-Yatırımlarının-Desteklenmesi-Programı.aspx",
-    "id": 211
-  },
-  {
-    "baslik": "Girişimci Destek Programı İş Geliştirme Çağrısı 2026 Yılı 2. Dönem Başvuruları Başladı",
-    "tur": "Hibe",
-    "kaynak": "Kosgeb",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "Tüm Sektörler"
-    ],
-    "tutar": null,
-    "durum": "açık",
-    "son": "2026-04-20",
-    "aciklama": "Girişimci Destek Programı İş Geliştirme Çağrısı 2026 Yılı 2. Dönem başvuruları başlamıştır.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7795/girisimci-destek-programi",
-    "id": 212
-  },
-  {
     "baslik": "Kırsal kalkınma desteği için başvuru süresi uzatıldı",
     "tur": "Hibe",
     "kaynak": "https://www.agronews.com.tr/",
@@ -2173,7 +2083,7 @@
       "Tarım"
     ],
     "tutar": null,
-    "durum": "açık",
+    "durum": "kapandı",
     "son": "2026-11-28",
     "aciklama": "Kırsal kalkınma desteği için başvuru süresi uzatılmıştır.",
     "url": "https://www.tarimorman.gov.tr/Sayfalar/Destekler/Kırsal-Kalkınma-Yatırımlarının-Desteklenmesi-Programı.aspx",
