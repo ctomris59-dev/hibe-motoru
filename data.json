@@ -2075,36 +2075,6 @@
     "linkKontrol": "2026-12-07T17:59:53.475Z"
   },
   {
-    "baslik": "KOSGEB Girişimci Destek Programı 2026: 264 bin TL hibe, 2,25 milyon TL destek!",
-    "tur": "Hibe",
-    "kaynak": "İstanbul Ticaret Gazetesi",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "Tüm Sektörler"
-    ],
-    "tutar": "264 bin TL hibe, 2,25 milyon TL destek",
-    "durum": "açık",
-    "son": "2026-10-13",
-    "aciklama": "KOSGEB'in yenilenen girişimci destek programı kapsamında 264 bin TL hibe ve 2,25 milyon TL'ye kadar destek imkanı sunuluyor.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7705/girisimci-yetistirme-destek-programi",
-    "id": 214
-  },
-  {
-    "baslik": "KOSGEB’DEN KOBİ’LERİN YEŞİL DÖNÜŞÜMÜNE 3 MİLYAR TL’LİK DESTEK",
-    "tur": "Hibe",
-    "kaynak": "Kosgeb",
-    "grup": "Enerji ve Yeşil Dönüşüm",
-    "sektor": [
-      "KOBİ"
-    ],
-    "tutar": "3 Milyar TL",
-    "durum": "açık",
-    "son": "2026-11-16",
-    "aciklama": "KOSGEB, KOBİ'lerin yeşil dönüşüm süreçlerini desteklemek amacıyla 3 milyar TL'lik bir destek programı başlattı.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7706/kobi-ye%C5%9Fil-d%C3%B6n%C3%BC%C5%9F%C3%BCm-destek-programi",
-    "id": 215
-  },
-  {
     "baslik": "2026 KOSGEB Destekleri Başladı: Sanayiciye 5 Milyon TL’ye Kadar Geri Ödemesiz Hibe Rehberi",
     "tur": "Hibe",
     "kaynak": "Sanayi Gazetesi",
@@ -2113,7 +2083,7 @@
       "Sanayi"
     ],
     "tutar": "5 Milyon TL'ye Kadar",
-    "durum": "açık",
+    "durum": "kapandı",
     "son": "2026-11-26",
     "aciklama": "2026 yılı KOSGEB destekleri kapsamında sanayicilere 5 milyon TL'ye kadar geri ödemesiz hibe imkanı sunuluyor.",
     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7707/sanayi-sekt%C3%B6r%C3%BC-destek-programi",
@@ -2128,88 +2098,10 @@
       "Tüm Sektörler"
     ],
     "tutar": "Milyonluk",
-    "durum": "açık",
+    "durum": "kapandı",
     "son": "2026-11-27",
     "aciklama": "Erzincan'daki işletmelere yönelik milyonlarca liralık destek fırsatları sunuluyor, başvurular için son günler.",
     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7708/bolgesel-destekler",
     "id": 217
-  },
-  {
-    "baslik": "Girişimci Destek Programı İş Geliştirme Çağrısı 2026 Yılı 2. Dönem Başvuruları Başladı",
-    "tur": "Hibe",
-    "kaynak": "Kosgeb",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "Girişimcilik"
-    ],
-    "tutar": "Belirtilmemiş",
-    "durum": "açık",
-    "son": "2026-04-20",
-    "aciklama": "KOSGEB Girişimci Destek Programı kapsamında İş Geliştirme Çağrısı 2026 Yılı 2. Dönem başvuruları açıldı.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7709/girisimci-yetistirme-destek-programi",
-    "id": 218
-  },
-  {
-    "baslik": "Kadın girişimcilere destek yağıyor",
-    "tur": "Hibe",
-    "kaynak": "Sabah",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "Girişimcilik",
-      "Kadın Girişimciler"
-    ],
-    "tutar": "Belirtilmemiş",
-    "durum": "açık",
-    "son": "2026-07-06",
-    "aciklama": "Kadın girişimcilere yönelik çeşitli destek programları duyuruldu.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7710/kadin-girisimci-destek-programi",
-    "id": 219
-  },
-  {
-    "baslik": "İş kuracaklara büyük fırsat: KOSGEB 2 milyon TL destek başvurusu şartları neler 2026?",
-    "tur": "Hibe",
-    "kaynak": "Yeni Şafak",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "Yeni İşletmeler"
-    ],
-    "tutar": "2 Milyon TL",
-    "durum": "açık",
-    "son": "2026-04-21",
-    "aciklama": "Yeni iş kuracaklar için KOSGEB'in 2 milyon TL'ye kadar destek programı ve başvuru şartları açıklandı.",
-    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/7711/yeni-isletme-destek-programi",
-    "id": 220
-  },
-  {
-    "baslik": "1501-Sanayi Ar-Ge Projeleri Destekleme Programı 2026 Yılı 1. Çağrısı Sonuçları Açıklandı",
-    "tur": "Hibe",
-    "kaynak": "TÜBİTAK",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "Sanayi",
-      "Ar-Ge"
-    ],
-    "tutar": "Belirtilmemiş",
-    "durum": "açık",
-    "son": "2026-09-04",
-    "aciklama": "TÜBİTAK 1501 Sanayi Ar-Ge Destek Programı 2026 Yılı 1. Çağrısı sonuçları açıklandı.",
-    "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501",
-    "id": 221
-  },
-  {
-    "baslik": "KOBİ'lerin AR-GE projelerine dört koldan destek",
-    "tur": "Hibe",
-    "kaynak": "Sabah",
-    "grup": "Hibe Programları",
-    "sektor": [
-      "KOBİ",
-      "Ar-Ge"
-    ],
-    "tutar": "Belirtilmemiş",
-    "durum": "açık",
-    "son": "2026-07-26",
-    "aciklama": "KOBİ'lerin Ar-Ge projelerine yönelik çeşitli destekler sunuluyor.",
-    "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507",
-    "id": 222
   }
 ]
